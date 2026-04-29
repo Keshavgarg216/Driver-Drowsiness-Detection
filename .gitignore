@@ -1,0 +1,27 @@
+# Virtual environments
+.venv/
+.venv-1/
+__pycache__/
+*.pyc
+*.pyo
+
+# Dataset (too large for GitHub)
+dataset/
+
+# Logs
+logs/*.db
+logs/*.txt
+
+# Large model files
+models/*.dat
+models/*.task
+models/*.bz2
+
+# Keep .pth files if small, ignore if large
+# models/*.pth
+
+# Misc
+.vscode/
+*.egg-info/
+whl-*.whl
+share/
